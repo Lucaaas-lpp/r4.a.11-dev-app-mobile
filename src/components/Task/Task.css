@@ -1,0 +1,76 @@
+.task-card {
+    background: #e0e0e0;
+    border-radius: 25px;
+    padding: 25px;
+    margin: 25px 0;
+    width: 100%;
+    max-width: 550px;
+    box-shadow: 10px 10px 20px #bebebe,
+                -10px -10px 20px #ffffff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-card:hover {
+    box-shadow: 5px 5px 10px #bebebe,
+                -5px -5px 10px #ffffff;
+    transform: translateY(-3px);
+}
+
+.task-header h3 {
+    font-size: 1.3rem;
+    color: #3a1a6b;
+    letter-spacing: -0.5px;
+}
+
+.task-date {
+    font-size: 0.85rem;
+    color: #7f8c8d;
+    font-weight: 500;
+}
+
+.task-header button {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    background: #e0e0e0;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    color: #3a1a6b;
+    box-shadow: 5px 5px 10px #bebebe,
+                -5px -5px 10px #ffffff;
+    transition: all 0.2s ease;
+}
+
+.task-header button:active {
+    box-shadow: inset 3px 3px 6px #bebebe,
+                inset -3px -3px 6px #ffffff;
+    transform: scale(0.95);
+}
+
+.task-folders {
+    margin-top: 15px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.folder-badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #fff;
+    text-shadow: 1px 1px 1px rgba(0,0,0,0.2);
+    box-shadow: inset 2px 2px 4px rgba(0,0,0,0.3),
+                1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.task-details {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px dashed rgba(58, 26, 107, 0.2);
+}

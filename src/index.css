@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+h1, h2, h3 {
+  color: #3a1a6b;
+  font-weight: 700;
+}
