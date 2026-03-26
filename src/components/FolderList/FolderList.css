@@ -1,0 +1,48 @@
+.folder-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 900px;
+    margin-top: 20px;
+}
+
+.folder-card {
+    background: #e0e0e0;
+    padding: 25px 15px;
+    border-radius: 20px;
+    box-shadow: 8px 8px 16px #bebebe, 
+               -8px -8px 16px #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.folder-card:hover {
+    transform: translateY(-5px);
+}
+
+.folder-color-dot {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    box-shadow: inset 3px 3px 6px rgba(0,0,0,0.2), 
+                inset -3px -3px 6px rgba(255,255,255,0.3);
+}
+
+.folder-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #3a1a6b;
+    margin-bottom: 15px;
+}
+
+.folder-actions {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    justify-content: center;
+}

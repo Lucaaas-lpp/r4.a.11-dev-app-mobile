@@ -6,12 +6,10 @@ const Sort = () => {
     const { sortBy, setSortBy } = useTodo();
 
     return (
-        /* On utilise 'sort-container' pour l'effet de barre creusée */
         <div className="sort-container">
             <span className="sort-label">Trier par :</span>
             
             <button 
-                /* On ajoute 'sort-button' à tous les boutons pour l'effet 3D */
                 className={`sort-button ${sortBy === 'title' ? 'active' : ''}`} 
                 onClick={() => setSortBy('title')}
             >

@@ -1,0 +1,38 @@
+.app-footer {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    z-index: 100;
+}
+
+.btn-add {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: #e0e0e0;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    font-size: 2.5rem;
+    font-weight: 400;
+    color: #3a1a6b;
+    
+    box-shadow: 8px 8px 16px #bebebe, 
+                -8px -8px 16px #ffffff;
+    transition: all 0.2s ease;
+}
+
+.btn-add:hover {
+    transform: scale(1.05);
+    color: #ffffff;
+    background: #3a1a6b;
+}
+
+.btn-add:active {
+    transform: scale(0.95);
+    box-shadow: inset 6px 6px 12px rgba(0,0,0,0.2), 
+                inset -6px -6px 12px rgba(255,255,255,0.1);
+}

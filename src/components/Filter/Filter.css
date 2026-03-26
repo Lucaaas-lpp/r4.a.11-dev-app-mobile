@@ -1,0 +1,49 @@
+.filter-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #e0e0e0;
+    border-radius: 20px;
+    box-shadow: inset 6px 6px 12px #bebebe, 
+                inset -6px -6px 12px #ffffff;
+    flex-wrap: wrap;
+}
+
+.filter-label {
+    font-weight: 600;
+    color: #3a1a6b;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-right: 10px;
+}
+
+.filter-button {
+    background: #e0e0e0;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #7f8c8d;
+    transition: all 0.3s ease;
+    box-shadow: 6px 6px 12px #bebebe, 
+                -6px -6px 12px #ffffff;
+}
+
+.filter-button:hover {
+    color: #3a1a6b;
+    transform: translateY(-2px);
+}
+
+.filter-button.active {
+    color: #ffffff;
+    background: #3a1a6b; /* Midnight Purple */
+    box-shadow: inset 4px 4px 8px #261146, 
+                4px 4px 10px rgba(58, 26, 107, 0.3);
+}

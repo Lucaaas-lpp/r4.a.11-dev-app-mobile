@@ -74,3 +74,77 @@
     padding-top: 20px;
     border-top: 1px dashed rgba(58, 26, 107, 0.2);
 }
+
+.task-edit-input, .task-edit-textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: none;
+    background: #e0e0e0;
+    font-family: inherit;
+    color: #333;
+    box-shadow: inset 3px 3px 6px #bebebe, 
+                inset -3px -3px 6px #ffffff;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.task-edit-input:focus, .task-edit-textarea:focus {
+    border: 1px solid rgba(58, 26, 107, 0.3);
+}
+
+.task-edit-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #3a1a6b;
+}
+
+.task-edit-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn-edit-action {
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: 0.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 4px 4px 8px #bebebe, -4px -4px 8px #ffffff;
+    transition: 0.2s;
+}
+
+.btn-edit-action.save {
+    background: #3a1a6b;
+    color: white;
+}
+
+.btn-edit-action.cancel {
+    background: #e0e0e0;
+    color: #e74c3c;
+}
+
+.btn-edit-action.start-edit {
+    background: #e0e0e0;
+    color: #3a1a6b;
+    margin-top: 15px;
+}
+
+.btn-edit-action:active {
+    transform: scale(0.95);
+    box-shadow: inset 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.btn-edit-action.delete {
+    background: #e0e0e0;
+    color: #e74c3c;
+    margin-left: 10px;
+}
+
+.btn-edit-action.delete:hover {
+    background: #e74c3c;
+    color: white;
+}
