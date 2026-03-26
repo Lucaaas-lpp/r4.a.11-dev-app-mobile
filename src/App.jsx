@@ -9,8 +9,6 @@ import Footer from './components/Footer/Footer';
 import Modal from './components/Modal/Modal';
 import FolderList from './components/FolderList/FolderList';
 
-import './App.css';
-
 const MainContent = () => {
     const { viewMode } = useTodo();
 

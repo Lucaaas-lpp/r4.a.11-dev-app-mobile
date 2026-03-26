@@ -2,7 +2,6 @@ import React from 'react';
 import { useTodo } from '../../context/TodoContext';
 import { ETAT_TERMINE } from '../../constants/enums';
 import Task from '../Task/Task';
-import './List.css';
 
 const List = () => {
     const { 
